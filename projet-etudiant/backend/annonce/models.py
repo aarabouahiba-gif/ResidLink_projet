@@ -18,15 +18,14 @@ class InformationAnnonce(models.Model):
     titre = models.CharField(max_length=200)
     quartier = models.CharField(max_length=100)
     description = models.TextField()
-    numeroTel=models.CharField(max_length=20)
-
     type = models.CharField(max_length=20, choices=TYPE_CHOICES)
+    numTelephone = models.CharField(max_length=20, blank=True, null=True)
+    prix_vente = models.DecimalField(max_digits=10, decimal_places=2, blank=True, null=True)
 
     image1 = models.ImageField(upload_to="annonces/", blank=True, null=True)
     image2 = models.ImageField(upload_to="annonces/", blank=True, null=True)
     image3 = models.ImageField(upload_to="annonces/", blank=True, null=True)
-    prix = models.DecimalField(max_digits=10, decimal_places=2)
-    vues = models.IntegerField(default=0)   #  popularité
+    vues = models.IntegerField(default=0)
 
     date_creation = models.DateTimeField(auto_now_add=True)
 

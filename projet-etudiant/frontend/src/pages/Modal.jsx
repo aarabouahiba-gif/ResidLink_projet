@@ -35,7 +35,7 @@ export function Modal(){
       <p className="text-muted">📍 {selected.quartier}</p>
       <p>{selected.description}</p>
       <hr />
-      <p><strong>Prix :</strong> {selected.prix ? `${selected.prix} DH / mois` : selected.prix ? `${selected.prix} DH` : "Non disponible"}</p>
+      <p><strong>Prix :</strong> {selected.prix_vente ? `${selected.prix_vente} DH / mois` : selected.prix_vente ? `${selected.prix_vente} DH` : "Non disponible"}</p>
       <p><strong>Type :</strong> {selected.type}</p>
                 </div>
             </div>
