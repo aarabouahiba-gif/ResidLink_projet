@@ -1,0 +1,18 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/env/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/db.sqlite3
+backend/media/
+*.sqlite3
+node_modules/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+/frontend/dist/
